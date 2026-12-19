@@ -17,7 +17,7 @@
     ],
     "license": "MIT",
     "engines": {
-        "node": ">=18"
+        "node": ">=24"
     },
     "keywords": [
         "git",
@@ -50,7 +50,7 @@
         "@types/benchmark": "^2.1.0",
         "@types/diff": "^5.0.0",
         "@types/jest": "^29.5.1",
-        "@types/node": "18.16.2",
+        "@types/node": "24",
         "@types/wcwidth": "^1.0.0",
         "benchmark": "^2.1.4",
         "cross-env": "^7.0.3",

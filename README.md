@@ -10,7 +10,7 @@ GitHub style split (side by side) diffs with syntax highlighting in your termina
 
 ## Usage
 
-This currently requires `node` version 14 or newer to run.
+This currently requires `node` version 24 or newer to run.
 
 ### Install globally
 
