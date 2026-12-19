@@ -6,7 +6,7 @@ const commonOptions = {
     outdir: './build',
     bundle: true,
     platform: 'node',
-    target: 'node18',
+    target: 'node24',
     format: 'esm',
     external: [
         'benchmark',
